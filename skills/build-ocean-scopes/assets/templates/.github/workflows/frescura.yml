@@ -1,0 +1,19 @@
+name: Frescura de los datos
+
+# Vigila la web desde afuera del servidor. Si los datos envejecen, el trabajo falla y GitHub avisa por correo a quien mantiene el repositorio.
+# GitHub suspende los horarios tras 60 días sin actividad en el repositorio: conviene revisarlo antes de cada campaña.
+on:
+  schedule:
+    - cron: '{{CHECK}}'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 pipeline/comprobar_web.py https://{{OWNER}}.github.io/{{SLUG}}/ --max-age-hours {{MAX_AGE}} --max-data-age-hours {{MAX_DATA_AGE}}

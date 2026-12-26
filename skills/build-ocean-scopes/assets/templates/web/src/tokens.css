@@ -1,0 +1,26 @@
+/* Punto de partida: la identidad de las plataformas Scope. Para otra marca, clara u oscura, cambia los valores y conserva los nombres. */
+:root {
+  --bg: #000;
+  --panel: #07070a;
+  --line: #26262e;
+  --brand: #5700ff;      /* títulos y bordes */
+  --action: #a8ff00;     /* lo que se puede tocar y lo que está activo */
+  --text: #fff;
+  --dim: #b4b4be;
+  --warn: #ffc233;
+  --error: #ff6b6b;
+  --gap: 8px;
+  --touch: 44px;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;    /* light si --bg es claro */
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; background: var(--bg); }
+body { font: 400 13px/1.45 'Fira Code', ui-monospace, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; color: var(--text); -webkit-text-size-adjust: 100%; }
+button, input, select { font: inherit; color: inherit; border-radius: 0; min-height: var(--touch); }
+/* menos de 16 px hace que iOS amplíe la página al enfocar */
+input, select { font-size: 16px; }
+:focus-visible { outline: 3px solid var(--text); outline-offset: -3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

@@ -1,0 +1,6 @@
+{
+  "limits": { "points": 20, "perPoint": 50, "perRun": 400, "runs": 24, "tracks": 4000, "active": 40, "perDay": 60, "keepHours": 48 },
+  "region": {{REGION}},
+  "sources": ["ejemplo"],
+  "compat": { "ejemplo": { "superficie": "ok", "fondo": "no" } }
+}

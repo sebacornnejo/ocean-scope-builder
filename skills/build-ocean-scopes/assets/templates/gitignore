@@ -1,0 +1,20 @@
+# datos, compilados y registros: se rehacen
+/almacen/
+/app/
+/publicacion/
+/.git-publicacion/
+/registro/
+/estado/
+/trabajo/
+/interno/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+# nunca
+.env
+.env.local
+.netrc
+*.ovpn
+*.pem
+*.key

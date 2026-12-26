@@ -1,0 +1,6 @@
+interface:
+  display_name: "Construir plataformas oceanográficas"
+  short_description: "Webs de campos y simulaciones para campañas, de los datos a la publicación"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  default_prompt: "Usa $build-ocean-scopes para diseñar y publicar una plataforma web para mi campaña."

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "campana",
+    "level": "info",
+    "text": {
+      "es": "Campaña en curso: los datos se revisan a las 08:00 UTC.",
+      "en": "Cruise under way: data are checked at 08:00 UTC."
+    }
+  }
+]
