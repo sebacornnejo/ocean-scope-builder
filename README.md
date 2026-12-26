@@ -46,7 +46,7 @@ El [documento de método](docs/method.md) vincula cada regla del skill con lo qu
 Dos patrones cubren casi todos los pedidos. En ambos, el servidor de cálculo solo inicia conexiones y nunca las recibe.
 
 ```mermaid
-flowchart LR
+flowchart TD
     F["Fuentes de datos"] --> C["Servidor de cálculo"]
     C -->|"git push"| P["Archivos estáticos en GitHub Pages"]
     P --> N["Navegador a bordo"]
@@ -179,7 +179,7 @@ The [method notes](docs/method.md) link each rule in the skill to what happened 
 Two patterns cover most requests. In both, the computing server only opens outgoing connections.
 
 ```mermaid
-flowchart LR
+flowchart TD
     F["Data sources"] --> C["Computing server"]
     C -->|"git push"| P["Static files on GitHub Pages"]
     P --> N["Browser on board"]
