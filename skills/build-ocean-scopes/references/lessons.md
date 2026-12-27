@@ -58,6 +58,7 @@ Casi todas las filas ocurrieron de verdad. Las que llevan un asterisco son riesg
 | Un nombre de capa inesperado frena toda la publicación | Se valida al publicar y no al guardar | Validar en `agregar()`: falla solo esa fuente |
 | El control externo dice «todo bien» con una fuente caída | Solo miraba avisos de nivel error | Fallar también con `download`, `compute` y `missing` |
 | Medición que tarda horas | Se abría el campo global | Recortar antes de calcular |
+| Cálculos que se caen al azar, sin mensaje de Python | Dos hilos escribían NetCDF a la vez y la biblioteca no lo admite: 9 de 24 terminaban con código −11 | Un candado al leer o escribir, o procesos en vez de hilos. Registrar el código de salida y repetir decenas de veces, no una |
 
 ## Cuentas, nube y GitHub
 
@@ -65,6 +66,8 @@ Casi todas las filas ocurrieron de verdad. Las que llevan un asterisco son riesg
 | --- | --- | --- |
 | Dirección nueva que no resuelve | Un «no existe» guardado en el DNS local | Esperar cerca de media hora. No tocar el sistema |
 | Resultado recién subido que falta | El almacén distribuido todavía no lo propagó | Responder «reintenta» y que la web insista |
+| Lista de correos expuesta en la nube * | Se validaba a las personas en la función pública | La lista queda en el servidor privado; la web manda una huella, la respuesta es igual para todos y el enlace llega por correo |
+| Todos pierden el acceso de golpe * | Un archivo de permisos vacío o ilegible se tomó como «nadie» | Vacío o ilegible cuenta como falla: no se revoca nada |
 | 404 momentáneo al desplegar la función | Cambio de versión en curso | Reintento corto |
 | `git` deja un archivo modificado tras conectarse | SSH agregó una línea al archivo de identidades | `CheckHostIP=no` y `UpdateHostKeys=no` |
 | GitHub rechaza una llave | Ya está en otro repositorio | Una llave por repositorio |
