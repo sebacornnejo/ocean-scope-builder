@@ -14,6 +14,8 @@ export GIT_SSH_COMMAND="ssh -i $LLAVE -o IdentitiesOnly=yes -o BatchMode=yes -o 
 export GIT_AUTHOR_NAME="{{OWNER}}" GIT_AUTHOR_EMAIL="{{EMAIL}}"
 export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
 
+# Los archivos temporales, en carpeta propia: /tmp es del sistema, lo usan todos y puede llenarse
+export TMPDIR="$RAIZ/trabajo/tmp"; mkdir -p "$TMPDIR"
 # Una publicación por vez, venga de cron o a mano
 mkdir -p "$RAIZ/registro"; exec 8>"$RAIZ/registro/.publicar"
 flock -w 1500 8 || { echo "Hay otra publicación en marcha" >&2; exit 1; }

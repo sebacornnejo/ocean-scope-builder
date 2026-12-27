@@ -57,6 +57,8 @@ Casi todas las filas ocurrieron de verdad. Las que llevan un asterisco son riesg
 | Republicación con el contenido anterior | La carpeta compilada no se actualizó | Copiar `dist` a `app` en el mismo paso |
 | Un nombre de capa inesperado frena toda la publicación | Se valida al publicar y no al guardar | Validar en `agregar()`: falla solo esa fuente |
 | El control externo dice «todo bien» con una fuente caída | Solo miraba avisos de nivel error | Fallar también con `download`, `compute` y `missing` |
+| Todo se detiene porque otra persona llenó `/tmp` | Hasta un `<<EOF` de bash crea ahí un archivo | `TMPDIR` en una carpeta propia. Probarlo con `LD_PRELOAD` que devuelva «sin espacio» al crear en `/tmp` |
+| Las pruebas llenaron un disco compartido | Decenas de repeticiones dejaron sus archivos intermedios | Trabajar en el disco grande, borrar en cada repetición y mirar `df` antes y después |
 | Medición que tarda horas | Se abría el campo global | Recortar antes de calcular |
 | Cálculos que se caen al azar, sin mensaje de Python | Dos hilos escribían NetCDF a la vez y la biblioteca no lo admite: 9 de 24 terminaban con código −11 | Un candado al leer o escribir, o procesos en vez de hilos. Registrar el código de salida y repetir decenas de veces, no una |
 
